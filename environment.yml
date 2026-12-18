@@ -1,0 +1,24 @@
+name: lejepa
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - numpy
+  - matplotlib
+  - tqdm
+  - pip
+  - pip:
+      # ----- Primary indexes -----
+      - --index-url https://download.pytorch.org/whl/cu121
+      - --extra-index-url https://pypi.org/simple
+
+      # ----- PyTorch (CUDA 12.1 build; works on CUDA 12.2 drivers) -----
+      - torch==2.4.1
+      - torchvision==0.19.1
+
+      # ----- Model / data -----
+      - timm>=1.0.3
+      - pycocotools
+      - wandb

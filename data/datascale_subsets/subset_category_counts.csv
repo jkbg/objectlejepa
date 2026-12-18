@@ -1,0 +1,721 @@
+subset_seed,n,category_id,category,supercategory,n_instances,n_images
+0,256,1,person,person,578,136
+0,256,2,bicycle,vehicle,17,9
+0,256,3,car,vehicle,92,27
+0,256,4,motorcycle,vehicle,3,3
+0,256,5,airplane,vehicle,10,7
+0,256,6,bus,vehicle,17,10
+0,256,7,train,vehicle,7,6
+0,256,8,truck,vehicle,19,12
+0,256,9,boat,vehicle,17,7
+0,256,10,traffic light,outdoor,26,9
+0,256,11,fire hydrant,outdoor,4,4
+0,256,13,stop sign,outdoor,2,2
+0,256,14,parking meter,outdoor,2,1
+0,256,15,bench,outdoor,13,8
+0,256,16,bird,animal,11,6
+0,256,17,cat,animal,16,16
+0,256,18,dog,animal,7,7
+0,256,19,horse,animal,21,12
+0,256,20,sheep,animal,30,3
+0,256,21,cow,animal,35,7
+0,256,22,elephant,animal,9,4
+0,256,23,bear,animal,4,4
+0,256,24,zebra,animal,1,1
+0,256,25,giraffe,animal,18,8
+0,256,27,backpack,accessory,15,7
+0,256,28,umbrella,accessory,13,9
+0,256,31,handbag,accessory,34,18
+0,256,32,tie,accessory,20,11
+0,256,33,suitcase,accessory,43,13
+0,256,34,frisbee,sports,6,5
+0,256,35,skis,sports,18,6
+0,256,36,snowboard,sports,4,3
+0,256,37,sports ball,sports,21,12
+0,256,38,kite,sports,9,3
+0,256,39,baseball bat,sports,6,5
+0,256,40,baseball glove,sports,9,5
+0,256,41,skateboard,sports,4,4
+0,256,42,surfboard,sports,22,8
+0,256,43,tennis racket,sports,17,9
+0,256,44,bottle,kitchen,66,20
+0,256,46,wine glass,kitchen,10,5
+0,256,47,cup,kitchen,28,14
+0,256,48,fork,kitchen,10,7
+0,256,49,knife,kitchen,12,6
+0,256,50,spoon,kitchen,4,2
+0,256,51,bowl,kitchen,25,16
+0,256,52,banana,food,42,8
+0,256,53,apple,food,23,6
+0,256,54,sandwich,food,12,6
+0,256,55,orange,food,15,3
+0,256,56,broccoli,food,2,2
+0,256,57,carrot,food,6,2
+0,256,58,hot dog,food,3,3
+0,256,59,pizza,food,11,5
+0,256,60,donut,food,11,1
+0,256,61,cake,food,31,13
+0,256,62,chair,furniture,101,32
+0,256,63,couch,furniture,13,11
+0,256,64,potted plant,furniture,7,4
+0,256,65,bed,furniture,11,10
+0,256,67,dining table,furniture,31,26
+0,256,70,toilet,furniture,5,5
+0,256,72,tv,electronic,5,5
+0,256,73,laptop,electronic,21,10
+0,256,74,mouse,electronic,2,1
+0,256,75,remote,electronic,8,4
+0,256,76,keyboard,electronic,3,3
+0,256,77,cell phone,electronic,17,15
+0,256,78,microwave,appliance,6,6
+0,256,79,oven,appliance,10,9
+0,256,80,toaster,appliance,0,0
+0,256,81,sink,appliance,7,6
+0,256,82,refrigerator,appliance,6,4
+0,256,84,book,indoor,34,12
+0,256,85,clock,indoor,13,8
+0,256,86,vase,indoor,20,14
+0,256,87,scissors,indoor,0,0
+0,256,88,teddy bear,indoor,8,4
+0,256,89,hair drier,indoor,0,0
+0,256,90,toothbrush,indoor,0,0
+0,512,1,person,person,1108,268
+0,512,2,bicycle,vehicle,44,19
+0,512,3,car,vehicle,212,55
+0,512,4,motorcycle,vehicle,67,13
+0,512,5,airplane,vehicle,16,11
+0,512,6,bus,vehicle,30,21
+0,512,7,train,vehicle,17,14
+0,512,8,truck,vehicle,50,27
+0,512,9,boat,vehicle,22,11
+0,512,10,traffic light,outdoor,65,19
+0,512,11,fire hydrant,outdoor,7,7
+0,512,13,stop sign,outdoor,5,5
+0,512,14,parking meter,outdoor,4,2
+0,512,15,bench,outdoor,43,23
+0,512,16,bird,animal,34,18
+0,512,17,cat,animal,25,25
+0,512,18,dog,animal,13,13
+0,512,19,horse,animal,29,17
+0,512,20,sheep,animal,39,4
+0,512,21,cow,animal,47,11
+0,512,22,elephant,animal,20,8
+0,512,23,bear,animal,5,5
+0,512,24,zebra,animal,36,8
+0,512,25,giraffe,animal,26,14
+0,512,27,backpack,accessory,43,23
+0,512,28,umbrella,accessory,21,14
+0,512,31,handbag,accessory,59,31
+0,512,32,tie,accessory,33,17
+0,512,33,suitcase,accessory,53,18
+0,512,34,frisbee,sports,8,7
+0,512,35,skis,sports,33,10
+0,512,36,snowboard,sports,14,6
+0,512,37,sports ball,sports,42,21
+0,512,38,kite,sports,38,10
+0,512,39,baseball bat,sports,10,8
+0,512,40,baseball glove,sports,14,8
+0,512,41,skateboard,sports,18,11
+0,512,42,surfboard,sports,36,20
+0,512,43,tennis racket,sports,29,20
+0,512,44,bottle,kitchen,133,39
+0,512,46,wine glass,kitchen,21,11
+0,512,47,cup,kitchen,89,45
+0,512,48,fork,kitchen,27,17
+0,512,49,knife,kitchen,27,15
+0,512,50,spoon,kitchen,22,16
+0,512,51,bowl,kitchen,63,38
+0,512,52,banana,food,62,17
+0,512,53,apple,food,31,10
+0,512,54,sandwich,food,21,9
+0,512,55,orange,food,25,5
+0,512,56,broccoli,food,15,7
+0,512,57,carrot,food,20,4
+0,512,58,hot dog,food,4,4
+0,512,59,pizza,food,17,8
+0,512,60,donut,food,17,4
+0,512,61,cake,food,62,23
+0,512,62,chair,furniture,170,61
+0,512,63,couch,furniture,21,18
+0,512,64,potted plant,furniture,21,14
+0,512,65,bed,furniture,20,18
+0,512,67,dining table,furniture,62,53
+0,512,70,toilet,furniture,17,16
+0,512,72,tv,electronic,18,15
+0,512,73,laptop,electronic,30,18
+0,512,74,mouse,electronic,7,5
+0,512,75,remote,electronic,39,18
+0,512,76,keyboard,electronic,7,7
+0,512,77,cell phone,electronic,29,24
+0,512,78,microwave,appliance,9,9
+0,512,79,oven,appliance,23,21
+0,512,80,toaster,appliance,0,0
+0,512,81,sink,appliance,17,16
+0,512,82,refrigerator,appliance,12,9
+0,512,84,book,indoor,97,24
+0,512,85,clock,indoor,17,11
+0,512,86,vase,indoor,32,22
+0,512,87,scissors,indoor,0,0
+0,512,88,teddy bear,indoor,16,9
+0,512,89,hair drier,indoor,0,0
+0,512,90,toothbrush,indoor,0,0
+0,1024,1,person,person,2247,560
+0,1024,2,bicycle,vehicle,100,37
+0,1024,3,car,vehicle,434,110
+0,1024,4,motorcycle,vehicle,88,23
+0,1024,5,airplane,vehicle,42,28
+0,1024,6,bus,vehicle,75,41
+0,1024,7,train,vehicle,46,28
+0,1024,8,truck,vehicle,91,52
+0,1024,9,boat,vehicle,79,28
+0,1024,10,traffic light,outdoor,121,39
+0,1024,11,fire hydrant,outdoor,15,15
+0,1024,13,stop sign,outdoor,11,11
+0,1024,14,parking meter,outdoor,11,5
+0,1024,15,bench,outdoor,83,49
+0,1024,16,bird,animal,86,31
+0,1024,17,cat,animal,42,38
+0,1024,18,dog,animal,39,31
+0,1024,19,horse,animal,48,26
+0,1024,20,sheep,animal,46,5
+0,1024,21,cow,animal,76,18
+0,1024,22,elephant,animal,31,11
+0,1024,23,bear,animal,10,10
+0,1024,24,zebra,animal,56,17
+0,1024,25,giraffe,animal,67,31
+0,1024,27,backpack,accessory,101,52
+0,1024,28,umbrella,accessory,66,33
+0,1024,31,handbag,accessory,116,58
+0,1024,32,tie,accessory,63,35
+0,1024,33,suitcase,accessory,65,22
+0,1024,34,frisbee,sports,21,19
+0,1024,35,skis,sports,72,28
+0,1024,36,snowboard,sports,38,18
+0,1024,37,sports ball,sports,77,48
+0,1024,38,kite,sports,75,19
+0,1024,39,baseball bat,sports,36,22
+0,1024,40,baseball glove,sports,32,20
+0,1024,41,skateboard,sports,61,30
+0,1024,42,surfboard,sports,52,30
+0,1024,43,tennis racket,sports,42,32
+0,1024,44,bottle,kitchen,236,75
+0,1024,46,wine glass,kitchen,69,22
+0,1024,47,cup,kitchen,193,79
+0,1024,48,fork,kitchen,57,38
+0,1024,49,knife,kitchen,56,30
+0,1024,50,spoon,kitchen,58,34
+0,1024,51,bowl,kitchen,118,65
+0,1024,52,banana,food,80,26
+0,1024,53,apple,food,42,14
+0,1024,54,sandwich,food,48,19
+0,1024,55,orange,food,36,9
+0,1024,56,broccoli,food,56,13
+0,1024,57,carrot,food,51,9
+0,1024,58,hot dog,food,22,7
+0,1024,59,pizza,food,39,21
+0,1024,60,donut,food,48,9
+0,1024,61,cake,food,102,39
+0,1024,62,chair,furniture,328,117
+0,1024,63,couch,furniture,45,39
+0,1024,64,potted plant,furniture,51,34
+0,1024,65,bed,furniture,38,33
+0,1024,67,dining table,furniture,118,98
+0,1024,70,toilet,furniture,29,28
+0,1024,72,tv,electronic,41,33
+0,1024,73,laptop,electronic,69,35
+0,1024,74,mouse,electronic,18,14
+0,1024,75,remote,electronic,65,32
+0,1024,76,keyboard,electronic,36,18
+0,1024,77,cell phone,electronic,57,45
+0,1024,78,microwave,appliance,15,14
+0,1024,79,oven,appliance,30,28
+0,1024,80,toaster,appliance,2,2
+0,1024,81,sink,appliance,43,39
+0,1024,82,refrigerator,appliance,24,21
+0,1024,84,book,indoor,214,49
+0,1024,85,clock,indoor,50,39
+0,1024,86,vase,indoor,45,33
+0,1024,87,scissors,indoor,6,5
+0,1024,88,teddy bear,indoor,29,17
+0,1024,89,hair drier,indoor,0,0
+0,1024,90,toothbrush,indoor,4,4
+1,256,1,person,person,552,133
+1,256,2,bicycle,vehicle,6,5
+1,256,3,car,vehicle,67,21
+1,256,4,motorcycle,vehicle,4,4
+1,256,5,airplane,vehicle,10,6
+1,256,6,bus,vehicle,7,3
+1,256,7,train,vehicle,14,5
+1,256,8,truck,vehicle,9,9
+1,256,9,boat,vehicle,25,8
+1,256,10,traffic light,outdoor,20,6
+1,256,11,fire hydrant,outdoor,1,1
+1,256,13,stop sign,outdoor,7,7
+1,256,14,parking meter,outdoor,1,1
+1,256,15,bench,outdoor,20,12
+1,256,16,bird,animal,21,7
+1,256,17,cat,animal,5,5
+1,256,18,dog,animal,8,8
+1,256,19,horse,animal,32,8
+1,256,20,sheep,animal,12,4
+1,256,21,cow,animal,16,5
+1,256,22,elephant,animal,21,6
+1,256,23,bear,animal,4,3
+1,256,24,zebra,animal,27,5
+1,256,25,giraffe,animal,6,4
+1,256,27,backpack,accessory,20,14
+1,256,28,umbrella,accessory,45,8
+1,256,31,handbag,accessory,21,14
+1,256,32,tie,accessory,12,7
+1,256,33,suitcase,accessory,3,3
+1,256,34,frisbee,sports,11,9
+1,256,35,skis,sports,17,7
+1,256,36,snowboard,sports,5,5
+1,256,37,sports ball,sports,19,12
+1,256,38,kite,sports,1,1
+1,256,39,baseball bat,sports,4,4
+1,256,40,baseball glove,sports,12,6
+1,256,41,skateboard,sports,24,11
+1,256,42,surfboard,sports,18,14
+1,256,43,tennis racket,sports,13,11
+1,256,44,bottle,kitchen,39,14
+1,256,46,wine glass,kitchen,14,5
+1,256,47,cup,kitchen,41,25
+1,256,48,fork,kitchen,14,12
+1,256,49,knife,kitchen,15,10
+1,256,50,spoon,kitchen,17,12
+1,256,51,bowl,kitchen,24,12
+1,256,52,banana,food,37,5
+1,256,53,apple,food,44,12
+1,256,54,sandwich,food,13,6
+1,256,55,orange,food,33,9
+1,256,56,broccoli,food,15,5
+1,256,57,carrot,food,23,6
+1,256,58,hot dog,food,6,2
+1,256,59,pizza,food,26,13
+1,256,60,donut,food,9,1
+1,256,61,cake,food,24,9
+1,256,62,chair,furniture,103,25
+1,256,63,couch,furniture,14,11
+1,256,64,potted plant,furniture,16,13
+1,256,65,bed,furniture,8,7
+1,256,67,dining table,furniture,29,24
+1,256,70,toilet,furniture,10,5
+1,256,72,tv,electronic,17,13
+1,256,73,laptop,electronic,20,8
+1,256,74,mouse,electronic,6,6
+1,256,75,remote,electronic,8,5
+1,256,76,keyboard,electronic,8,6
+1,256,77,cell phone,electronic,11,10
+1,256,78,microwave,appliance,3,3
+1,256,79,oven,appliance,9,9
+1,256,80,toaster,appliance,3,3
+1,256,81,sink,appliance,16,13
+1,256,82,refrigerator,appliance,4,4
+1,256,84,book,indoor,55,11
+1,256,85,clock,indoor,9,9
+1,256,86,vase,indoor,9,7
+1,256,87,scissors,indoor,1,1
+1,256,88,teddy bear,indoor,15,5
+1,256,89,hair drier,indoor,3,2
+1,256,90,toothbrush,indoor,5,2
+1,512,1,person,person,1096,289
+1,512,2,bicycle,vehicle,25,15
+1,512,3,car,vehicle,120,42
+1,512,4,motorcycle,vehicle,12,11
+1,512,5,airplane,vehicle,18,10
+1,512,6,bus,vehicle,19,11
+1,512,7,train,vehicle,30,17
+1,512,8,truck,vehicle,27,20
+1,512,9,boat,vehicle,80,22
+1,512,10,traffic light,outdoor,27,10
+1,512,11,fire hydrant,outdoor,6,6
+1,512,13,stop sign,outdoor,12,12
+1,512,14,parking meter,outdoor,2,2
+1,512,15,bench,outdoor,36,22
+1,512,16,bird,animal,41,13
+1,512,17,cat,animal,13,13
+1,512,18,dog,animal,19,16
+1,512,19,horse,animal,53,15
+1,512,20,sheep,animal,19,7
+1,512,21,cow,animal,70,16
+1,512,22,elephant,animal,31,11
+1,512,23,bear,animal,7,6
+1,512,24,zebra,animal,27,5
+1,512,25,giraffe,animal,17,9
+1,512,27,backpack,accessory,46,30
+1,512,28,umbrella,accessory,78,17
+1,512,31,handbag,accessory,41,28
+1,512,32,tie,accessory,24,16
+1,512,33,suitcase,accessory,26,9
+1,512,34,frisbee,sports,15,13
+1,512,35,skis,sports,21,11
+1,512,36,snowboard,sports,8,8
+1,512,37,sports ball,sports,30,22
+1,512,38,kite,sports,9,7
+1,512,39,baseball bat,sports,7,7
+1,512,40,baseball glove,sports,19,13
+1,512,41,skateboard,sports,41,22
+1,512,42,surfboard,sports,23,18
+1,512,43,tennis racket,sports,21,17
+1,512,44,bottle,kitchen,91,32
+1,512,46,wine glass,kitchen,36,12
+1,512,47,cup,kitchen,82,46
+1,512,48,fork,kitchen,25,20
+1,512,49,knife,kitchen,32,17
+1,512,50,spoon,kitchen,29,19
+1,512,51,bowl,kitchen,55,29
+1,512,52,banana,food,56,12
+1,512,53,apple,food,64,16
+1,512,54,sandwich,food,19,11
+1,512,55,orange,food,59,14
+1,512,56,broccoli,food,30,9
+1,512,57,carrot,food,49,10
+1,512,58,hot dog,food,8,4
+1,512,59,pizza,food,34,18
+1,512,60,donut,food,35,5
+1,512,61,cake,food,44,16
+1,512,62,chair,furniture,175,48
+1,512,63,couch,furniture,33,27
+1,512,64,potted plant,furniture,35,24
+1,512,65,bed,furniture,21,20
+1,512,67,dining table,furniture,53,46
+1,512,70,toilet,furniture,21,13
+1,512,72,tv,electronic,24,18
+1,512,73,laptop,electronic,24,12
+1,512,74,mouse,electronic,12,12
+1,512,75,remote,electronic,25,14
+1,512,76,keyboard,electronic,13,10
+1,512,77,cell phone,electronic,29,24
+1,512,78,microwave,appliance,5,5
+1,512,79,oven,appliance,15,15
+1,512,80,toaster,appliance,3,3
+1,512,81,sink,appliance,26,23
+1,512,82,refrigerator,appliance,9,8
+1,512,84,book,indoor,106,23
+1,512,85,clock,indoor,18,15
+1,512,86,vase,indoor,29,17
+1,512,87,scissors,indoor,2,2
+1,512,88,teddy bear,indoor,15,5
+1,512,89,hair drier,indoor,3,2
+1,512,90,toothbrush,indoor,9,6
+1,1024,1,person,person,2315,593
+1,1024,2,bicycle,vehicle,73,35
+1,1024,3,car,vehicle,309,95
+1,1024,4,motorcycle,vehicle,71,33
+1,1024,5,airplane,vehicle,32,20
+1,1024,6,bus,vehicle,39,26
+1,1024,7,train,vehicle,50,31
+1,1024,8,truck,vehicle,68,44
+1,1024,9,boat,vehicle,122,36
+1,1024,10,traffic light,outdoor,95,32
+1,1024,11,fire hydrant,outdoor,17,15
+1,1024,13,stop sign,outdoor,22,22
+1,1024,14,parking meter,outdoor,6,4
+1,1024,15,bench,outdoor,81,45
+1,1024,16,bird,animal,97,27
+1,1024,17,cat,animal,37,33
+1,1024,18,dog,animal,42,36
+1,1024,19,horse,animal,68,25
+1,1024,20,sheep,animal,68,18
+1,1024,21,cow,animal,117,30
+1,1024,22,elephant,animal,54,24
+1,1024,23,bear,animal,15,12
+1,1024,24,zebra,animal,29,6
+1,1024,25,giraffe,animal,34,17
+1,1024,27,backpack,accessory,91,61
+1,1024,28,umbrella,accessory,138,37
+1,1024,31,handbag,accessory,124,67
+1,1024,32,tie,accessory,43,31
+1,1024,33,suitcase,accessory,70,23
+1,1024,34,frisbee,sports,22,19
+1,1024,35,skis,sports,69,26
+1,1024,36,snowboard,sports,24,20
+1,1024,37,sports ball,sports,58,39
+1,1024,38,kite,sports,57,17
+1,1024,39,baseball bat,sports,20,20
+1,1024,40,baseball glove,sports,46,29
+1,1024,41,skateboard,sports,64,42
+1,1024,42,surfboard,sports,54,33
+1,1024,43,tennis racket,sports,35,30
+1,1024,44,bottle,kitchen,177,60
+1,1024,46,wine glass,kitchen,62,22
+1,1024,47,cup,kitchen,153,85
+1,1024,48,fork,kitchen,56,40
+1,1024,49,knife,kitchen,65,37
+1,1024,50,spoon,kitchen,51,36
+1,1024,51,bowl,kitchen,121,59
+1,1024,52,banana,food,86,19
+1,1024,53,apple,food,74,24
+1,1024,54,sandwich,food,44,24
+1,1024,55,orange,food,74,20
+1,1024,56,broccoli,food,61,19
+1,1024,57,carrot,food,57,13
+1,1024,58,hot dog,food,18,13
+1,1024,59,pizza,food,63,30
+1,1024,60,donut,food,77,11
+1,1024,61,cake,food,71,30
+1,1024,62,chair,furniture,339,96
+1,1024,63,couch,furniture,48,39
+1,1024,64,potted plant,furniture,61,37
+1,1024,65,bed,furniture,36,33
+1,1024,67,dining table,furniture,136,109
+1,1024,70,toilet,furniture,29,20
+1,1024,72,tv,electronic,43,34
+1,1024,73,laptop,electronic,39,23
+1,1024,74,mouse,electronic,21,19
+1,1024,75,remote,electronic,38,22
+1,1024,76,keyboard,electronic,25,19
+1,1024,77,cell phone,electronic,55,42
+1,1024,78,microwave,appliance,12,11
+1,1024,79,oven,appliance,31,28
+1,1024,80,toaster,appliance,5,5
+1,1024,81,sink,appliance,44,38
+1,1024,82,refrigerator,appliance,17,16
+1,1024,84,book,indoor,189,44
+1,1024,85,clock,indoor,36,31
+1,1024,86,vase,indoor,36,23
+1,1024,87,scissors,indoor,8,8
+1,1024,88,teddy bear,indoor,22,12
+1,1024,89,hair drier,indoor,3,2
+1,1024,90,toothbrush,indoor,14,10
+2,256,1,person,person,468,132
+2,256,2,bicycle,vehicle,25,7
+2,256,3,car,vehicle,128,34
+2,256,4,motorcycle,vehicle,24,8
+2,256,5,airplane,vehicle,13,5
+2,256,6,bus,vehicle,6,5
+2,256,7,train,vehicle,7,5
+2,256,8,truck,vehicle,10,7
+2,256,9,boat,vehicle,11,4
+2,256,10,traffic light,outdoor,30,9
+2,256,11,fire hydrant,outdoor,5,4
+2,256,13,stop sign,outdoor,6,5
+2,256,14,parking meter,outdoor,11,3
+2,256,15,bench,outdoor,23,9
+2,256,16,bird,animal,39,6
+2,256,17,cat,animal,12,9
+2,256,18,dog,animal,5,4
+2,256,19,horse,animal,28,9
+2,256,20,sheep,animal,18,3
+2,256,21,cow,animal,21,6
+2,256,22,elephant,animal,23,8
+2,256,23,bear,animal,3,3
+2,256,24,zebra,animal,8,5
+2,256,25,giraffe,animal,16,9
+2,256,27,backpack,accessory,20,13
+2,256,28,umbrella,accessory,32,10
+2,256,31,handbag,accessory,33,19
+2,256,32,tie,accessory,3,3
+2,256,33,suitcase,accessory,8,4
+2,256,34,frisbee,sports,3,3
+2,256,35,skis,sports,15,7
+2,256,36,snowboard,sports,8,4
+2,256,37,sports ball,sports,14,6
+2,256,38,kite,sports,21,6
+2,256,39,baseball bat,sports,8,5
+2,256,40,baseball glove,sports,5,5
+2,256,41,skateboard,sports,12,9
+2,256,42,surfboard,sports,6,6
+2,256,43,tennis racket,sports,6,6
+2,256,44,bottle,kitchen,62,22
+2,256,46,wine glass,kitchen,46,10
+2,256,47,cup,kitchen,49,24
+2,256,48,fork,kitchen,13,9
+2,256,49,knife,kitchen,23,11
+2,256,50,spoon,kitchen,17,8
+2,256,51,bowl,kitchen,39,15
+2,256,52,banana,food,51,11
+2,256,53,apple,food,7,5
+2,256,54,sandwich,food,16,6
+2,256,55,orange,food,18,6
+2,256,56,broccoli,food,43,8
+2,256,57,carrot,food,34,6
+2,256,58,hot dog,food,1,1
+2,256,59,pizza,food,9,6
+2,256,60,donut,food,4,2
+2,256,61,cake,food,10,9
+2,256,62,chair,furniture,94,27
+2,256,63,couch,furniture,8,8
+2,256,64,potted plant,furniture,6,6
+2,256,65,bed,furniture,5,3
+2,256,67,dining table,furniture,39,25
+2,256,70,toilet,furniture,5,4
+2,256,72,tv,electronic,14,14
+2,256,73,laptop,electronic,5,4
+2,256,74,mouse,electronic,5,5
+2,256,75,remote,electronic,4,4
+2,256,76,keyboard,electronic,7,6
+2,256,77,cell phone,electronic,11,9
+2,256,78,microwave,appliance,3,3
+2,256,79,oven,appliance,5,5
+2,256,80,toaster,appliance,0,0
+2,256,81,sink,appliance,8,8
+2,256,82,refrigerator,appliance,7,7
+2,256,84,book,indoor,23,5
+2,256,85,clock,indoor,16,12
+2,256,86,vase,indoor,16,8
+2,256,87,scissors,indoor,4,4
+2,256,88,teddy bear,indoor,1,1
+2,256,89,hair drier,indoor,0,0
+2,256,90,toothbrush,indoor,1,1
+2,512,1,person,person,1068,283
+2,512,2,bicycle,vehicle,45,12
+2,512,3,car,vehicle,219,58
+2,512,4,motorcycle,vehicle,31,14
+2,512,5,airplane,vehicle,20,12
+2,512,6,bus,vehicle,14,11
+2,512,7,train,vehicle,15,12
+2,512,8,truck,vehicle,33,22
+2,512,9,boat,vehicle,67,16
+2,512,10,traffic light,outdoor,33,12
+2,512,11,fire hydrant,outdoor,10,9
+2,512,13,stop sign,outdoor,13,10
+2,512,14,parking meter,outdoor,11,3
+2,512,15,bench,outdoor,36,16
+2,512,16,bird,animal,53,11
+2,512,17,cat,animal,22,18
+2,512,18,dog,animal,16,14
+2,512,19,horse,animal,45,17
+2,512,20,sheep,animal,18,3
+2,512,21,cow,animal,43,11
+2,512,22,elephant,animal,47,16
+2,512,23,bear,animal,5,5
+2,512,24,zebra,animal,15,9
+2,512,25,giraffe,animal,22,13
+2,512,27,backpack,accessory,51,29
+2,512,28,umbrella,accessory,62,22
+2,512,31,handbag,accessory,71,37
+2,512,32,tie,accessory,29,13
+2,512,33,suitcase,accessory,18,9
+2,512,34,frisbee,sports,8,8
+2,512,35,skis,sports,24,13
+2,512,36,snowboard,sports,18,9
+2,512,37,sports ball,sports,25,16
+2,512,38,kite,sports,58,15
+2,512,39,baseball bat,sports,14,11
+2,512,40,baseball glove,sports,9,9
+2,512,41,skateboard,sports,22,17
+2,512,42,surfboard,sports,17,16
+2,512,43,tennis racket,sports,15,12
+2,512,44,bottle,kitchen,109,43
+2,512,46,wine glass,kitchen,63,14
+2,512,47,cup,kitchen,81,43
+2,512,48,fork,kitchen,24,19
+2,512,49,knife,kitchen,34,21
+2,512,50,spoon,kitchen,26,16
+2,512,51,bowl,kitchen,55,27
+2,512,52,banana,food,99,18
+2,512,53,apple,food,19,10
+2,512,54,sandwich,food,24,11
+2,512,55,orange,food,34,12
+2,512,56,broccoli,food,59,11
+2,512,57,carrot,food,49,10
+2,512,58,hot dog,food,6,4
+2,512,59,pizza,food,19,9
+2,512,60,donut,food,5,3
+2,512,61,cake,food,22,17
+2,512,62,chair,furniture,171,54
+2,512,63,couch,furniture,17,15
+2,512,64,potted plant,furniture,18,14
+2,512,65,bed,furniture,15,13
+2,512,67,dining table,furniture,70,49
+2,512,70,toilet,furniture,15,14
+2,512,72,tv,electronic,24,23
+2,512,73,laptop,electronic,14,9
+2,512,74,mouse,electronic,7,7
+2,512,75,remote,electronic,10,8
+2,512,76,keyboard,electronic,12,9
+2,512,77,cell phone,electronic,22,19
+2,512,78,microwave,appliance,8,6
+2,512,79,oven,appliance,14,13
+2,512,80,toaster,appliance,0,0
+2,512,81,sink,appliance,18,17
+2,512,82,refrigerator,appliance,10,10
+2,512,84,book,indoor,90,20
+2,512,85,clock,indoor,30,19
+2,512,86,vase,indoor,35,19
+2,512,87,scissors,indoor,5,5
+2,512,88,teddy bear,indoor,14,7
+2,512,89,hair drier,indoor,0,0
+2,512,90,toothbrush,indoor,1,1
+2,1024,1,person,person,2180,580
+2,1024,2,bicycle,vehicle,77,26
+2,1024,3,car,vehicle,459,115
+2,1024,4,motorcycle,vehicle,66,30
+2,1024,5,airplane,vehicle,42,26
+2,1024,6,bus,vehicle,50,33
+2,1024,7,train,vehicle,31,26
+2,1024,8,truck,vehicle,87,58
+2,1024,9,boat,vehicle,108,29
+2,1024,10,traffic light,outdoor,120,36
+2,1024,11,fire hydrant,outdoor,23,21
+2,1024,13,stop sign,outdoor,20,16
+2,1024,14,parking meter,outdoor,12,4
+2,1024,15,bench,outdoor,71,40
+2,1024,16,bird,animal,141,25
+2,1024,17,cat,animal,47,40
+2,1024,18,dog,animal,41,34
+2,1024,19,horse,animal,73,28
+2,1024,20,sheep,animal,47,10
+2,1024,21,cow,animal,73,19
+2,1024,22,elephant,animal,75,27
+2,1024,23,bear,animal,7,7
+2,1024,24,zebra,animal,53,19
+2,1024,25,giraffe,animal,38,21
+2,1024,27,backpack,accessory,94,52
+2,1024,28,umbrella,accessory,95,38
+2,1024,31,handbag,accessory,141,65
+2,1024,32,tie,accessory,59,26
+2,1024,33,suitcase,accessory,30,17
+2,1024,34,frisbee,sports,17,17
+2,1024,35,skis,sports,51,27
+2,1024,36,snowboard,sports,30,16
+2,1024,37,sports ball,sports,43,32
+2,1024,38,kite,sports,102,22
+2,1024,39,baseball bat,sports,17,14
+2,1024,40,baseball glove,sports,24,21
+2,1024,41,skateboard,sports,35,24
+2,1024,42,surfboard,sports,51,33
+2,1024,43,tennis racket,sports,39,32
+2,1024,44,bottle,kitchen,187,76
+2,1024,46,wine glass,kitchen,117,25
+2,1024,47,cup,kitchen,151,82
+2,1024,48,fork,kitchen,46,37
+2,1024,49,knife,kitchen,69,41
+2,1024,50,spoon,kitchen,59,33
+2,1024,51,bowl,kitchen,132,59
+2,1024,52,banana,food,142,27
+2,1024,53,apple,food,25,12
+2,1024,54,sandwich,food,43,23
+2,1024,55,orange,food,51,16
+2,1024,56,broccoli,food,106,25
+2,1024,57,carrot,food,72,19
+2,1024,58,hot dog,food,12,7
+2,1024,59,pizza,food,47,20
+2,1024,60,donut,food,27,8
+2,1024,61,cake,food,57,29
+2,1024,62,chair,furniture,331,102
+2,1024,63,couch,furniture,48,40
+2,1024,64,potted plant,furniture,40,30
+2,1024,65,bed,furniture,37,32
+2,1024,67,dining table,furniture,154,110
+2,1024,70,toilet,furniture,31,29
+2,1024,72,tv,electronic,46,40
+2,1024,73,laptop,electronic,26,20
+2,1024,74,mouse,electronic,11,11
+2,1024,75,remote,electronic,27,19
+2,1024,76,keyboard,electronic,20,14
+2,1024,77,cell phone,electronic,56,42
+2,1024,78,microwave,appliance,14,12
+2,1024,79,oven,appliance,22,21
+2,1024,80,toaster,appliance,2,2
+2,1024,81,sink,appliance,53,38
+2,1024,82,refrigerator,appliance,21,19
+2,1024,84,book,indoor,185,40
+2,1024,85,clock,indoor,55,40
+2,1024,86,vase,indoor,65,40
+2,1024,87,scissors,indoor,13,9
+2,1024,88,teddy bear,indoor,32,12
+2,1024,89,hair drier,indoor,2,1
+2,1024,90,toothbrush,indoor,4,3

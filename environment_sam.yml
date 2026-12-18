@@ -1,0 +1,28 @@
+name: sam
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - numpy
+  - pillow
+  - tqdm
+  - pip
+  - pip:
+      # ----- Primary indexes -----
+      - --index-url https://download.pytorch.org/whl/cu121
+      - --extra-index-url https://pypi.org/simple
+
+      # ----- PyTorch (SAM 2 requires torch>=2.5.1) -----
+      - torch==2.5.1
+      - torchvision==0.20.1
+
+      # ----- COCO loader -----
+      - pycocotools
+
+      # ----- HuggingFace hub (SAM 2 uses it to fetch pretrained weights) -----
+      - huggingface_hub
+
+      # ----- SAM 2 (Meta's official package, from GitHub) -----
+      - "SAM-2 @ git+https://github.com/facebookresearch/sam2.git"
